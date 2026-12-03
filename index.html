@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <meta name="description" content="Deskii is an idle battler that lives on your Mac desktop. Meet your hero, take on bosses, and make the battlefield your own.">
+  <title>Deskii — A little battler for your Mac desktop</title>
+  <link rel="icon" type="image/png" href="assets/deskii-app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Deskii home"><img src="assets/deskii-app-icon.png" alt=""><span>deskii</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#how-it-works">The loop</a>
+      <a href="#styles">Styles</a>
+      <a href="support/">Support</a>
+      <a href="privacy/">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A desktop idle battler for Mac</p>
+        <h1 id="hero-title">A little adventure.<br><span>Always in the corner.</span></h1>
+        <p class="hero-lede">Deskii lives on your Mac desktop: your hero fights automatically while you work, then comes back with rewards to collect and gear to upgrade.</p>
+        <div class="hero-meta">
+          <span class="status-pill">Coming to the Mac App Store</span>
+          <span class="requirements">macOS 14+ <i></i> Apple silicon &amp; Intel</span>
+        </div>
+      </div>
+
+      <div class="battle-frame" id="how-it-works">
+        <div class="frame-topline"><span><b></b> GAMEPLAY PREVIEW</span><span>ICE MAGE · STAGE 50,000</span></div>
+        <div class="battle-media">
+          <video id="battle-video" muted loop playsinline preload="metadata" poster="assets/battle-poster.jpg" aria-label="Deskii’s hero fighting a boss in a pixel-art city">
+            <source src="assets/deskii-battle-h264.mp4" type="video/mp4">
+          </video>
+          <noscript><img src="assets/battle-poster.jpg" alt="A pixel-art hero and reward bag face a boss in a nighttime city"></noscript>
+        </div>
+        <div class="frame-bottomline">
+          <p>Automatic combat keeps moving. Check back to collect offline coins and gear.</p>
+          <button id="battle-toggle" class="play-toggle" type="button" aria-controls="battle-video" aria-label="Pause battle footage">
+            <span class="control-icon" aria-hidden="true">Ⅱ</span><span class="control-label">Pause footage</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="loop-strip" aria-label="The gameplay loop">
+        <div><span class="loop-number">01</span><span><b>Fight</b><small>Waves clear on their own</small></span></div>
+        <span class="loop-divider" aria-hidden="true"></span>
+        <div><span class="loop-number">02</span><span><b>Collect</b><small>Coins and gear wait in your bag</small></span></div>
+        <span class="loop-divider" aria-hidden="true"></span>
+        <div><span class="loop-number">03</span><span><b>Grow</b><small>Upgrade, then take on the boss</small></span></div>
+      </div>
+    </section>
+
+    <section class="style-section section-wrap" id="styles" aria-labelledby="styles-title">
+      <div class="style-copy">
+        <p class="eyebrow">Make the corner yours</p>
+        <h2 id="styles-title">Same little hero.<br><span>A new kind of world.</span></h2>
+        <p>Change your hero’s look and the scenery around them. Browse each look in the Style window, unlock the ones you like, and apply a new mood whenever you want.</p>
+        <div class="style-facts"><span>Hero looks</span><span>Battlefield scenery</span><span>Mix and match</span></div>
+      </div>
+      <figure class="style-shot">
+        <img src="Deskii_SR_IceMage_Battle.png" alt="Deskii’s Style window showing selectable hero and battlefield looks" loading="lazy">
+        <figcaption><span class="caption-mark"></span> A peek inside the Style window</figcaption>
+      </figure>
+    </section>
+
+    <section class="closing section-wrap">
+      <img src="assets/deskii-app-icon.png" alt="" loading="lazy">
+      <div><p class="eyebrow">A tiny world, right on your desktop</p><h2>Keep your place.<br>Keep your progress.</h2></div>
+      <p>Deskii saves on your Mac and keeps the reward bag filling while you’re away. Come back when you’re ready for the next boss.</p>
+      <a class="text-link" href="support/">Have a question? Visit support <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="./" aria-label="Deskii home"><img src="assets/deskii-app-icon.png" alt=""><span>deskii</span></a>
+    <p>Made for the small spaces in your day.</p>
+    <div class="footer-links"><a href="support/">Support</a><a href="privacy/">Privacy</a></div>
+    <small>© <span data-year>2026</span> Deskii</small>
+  </footer>
+</body>
+</html>
