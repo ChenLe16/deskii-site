@@ -16,4 +16,4 @@ Then open `http://localhost:4173/`.
 
 GitHub Pages publishes the `main` branch from the repository root at <https://chenle16.github.io/deskii-site/>. Internal links and assets are relative, so routes work under the project URL.
 
-The privacy policy states that resolved support messages are deleted after 90 days. The support mailbox needs a real cleanup practice to match that policy.
+The privacy policy does not promise a fixed automatic deletion period for support emails. Process requests to delete support messages sent to the published support address.
