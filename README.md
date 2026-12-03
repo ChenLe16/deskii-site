@@ -14,6 +14,6 @@ Then open `http://localhost:4173/`.
 
 ## GitHub Pages
 
-Enable Pages for the `main` branch and publish from the repository root. Internal links and assets are relative, so the pages also work under a project URL such as `https://chenle16.github.io/deskii-site/`.
+GitHub Pages publishes the `main` branch from the repository root at <https://chenle16.github.io/deskii-site/>. Internal links and assets are relative, so routes work under the project URL.
 
 The privacy policy states that resolved support messages are deleted after 90 days. The support mailbox needs a real cleanup practice to match that policy.
